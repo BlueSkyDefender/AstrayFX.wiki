@@ -9,7 +9,7 @@ If you downloaded the shader and just dropped it in with the ReShade.dll then ju
 
 Below are is a new option that opens up in the RadiantGI menu that give you more control over this LUT. Use it to fine tune it.
 
-You can also make your own LUT to target other things in game. A other idea is Maybe retarget the LUT to look only for Green and apply SSLT to leafs/grass.......
+You can also make your own LUT to target other things in game. Another idea is Maybe retarget the LUT to look only for Green and apply SSLT to leafs/grass.......
 </pre>
 
 ## Subsurface Scattering Extras
