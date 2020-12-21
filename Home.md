@@ -1,4 +1,1 @@
-Welcome to the AstrayFX wiki!
-
-RadiantGI
-
+####Welcome to the AstrayFX wiki!
