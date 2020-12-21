@@ -3,9 +3,9 @@
 
 ## LUT Install
 <pre>
-Save this texture as IsolateSkintones.png and drop it in the same folder that you installed RadiantGI.fx with all verions of ReShade.
+Save this texture as "IsolateSkintones.png" and drop it in the same folder that you installed RadiantGI.fx with all versions of ReShade.
 
-If you downloaded the shader and just dropped it in with the ReShade.dll then just drop it next to the shader. 
+If you get the error V__TexName You need to also place a copy of "IsolateSkintones.png." In your texture folder as well. Seems like a ReShade Bug.
 
 Below are is a new option that opens up in the RadiantGI menu that give you more control over this LUT. Use it to fine tune it.
 
