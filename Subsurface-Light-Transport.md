@@ -3,15 +3,13 @@
 
 ## LUT Install
 <pre>
-Save this texture as IsolateSkintones.png and drop it in the texture folder if you installed RadiantGI with the ReShade Installer.
+Save this texture as IsolateSkintones.png and drop it in the same folder that you installed RadiantGI.fx with all verions of ReShade.
 
 If you downloaded the shader and just dropped it in with the ReShade.dll then just drop it next to the shader. 
 
-If it's an older version of ReShade Just Drop it in with the Shader.
-
-For when you have your own installation, You need to target ReShade to the correct Texture Folder that you made.
-
 Below are is a new option that opens up in the RadiantGI menu that give you more control over this LUT. Use it to fine tune it.
+
+You can also make your own LUT to target other things in game. A other idea is Maybe retarget the LUT to look only for Green and apply SSLT to leafs/grass.......
 </pre>
 
 ## Subsurface Scattering Extras
