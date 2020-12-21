@@ -2,8 +2,6 @@
 
 <img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="600" height="950">
 
-### Depth Map
-
 ## Point Cloud Global Illumination
 <pre>
 Samples                    -[◄▪▪▪6▪▪▪▪▪▪▪►]+        GI Sample Quantity is used to increase samples amount as a side effect this reduces noise.
@@ -20,7 +18,16 @@ Upper Scattering           -[◄▪▪▪▪0.5▪▪▪▪►]+        Control 
 Deep Scattering            -[◄▪▪▪▪0.1▪▪▪▪►]+        Control Thickness Estimation Form Factor to create a Deep Tissue Scattering effect.
 Internal Color & Luma Map  -[◄0.333►]+-[◄0.0▪►]+-[◄0.0▪►]+-[◄0.333►]+ Since I can't tell what the internal color of the Deep Tissue you need to set this your self for RGB. The last one controls the Luma Map that lets bright lights approximate deep tissue color.
 Subsurface Diffusion Blur  -[◄▪▪0.125▪▪▪▪►]+         Diffusion Blur is used too softens the lighting and makes the person a little more realistic by mimicking this effect skin has on light. Simulate light diffusion favor red blurring over other colors.
+</pre>
 
+## Image
+<pre>
+Blend Mode                  [Mix ▼]                 Use this to change the look of GI when applied to the final image. | Mix | Overlay | Softlight | Add |
+Power                      -[◄▪▪▪▪0.5▪▪▪▪►]+        Main overall GI application power control.
+Luma Power                 -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the white Luma strength of the image.
+Saturation                 -[◄▪▪▪▪1.0▪▪▪▪►]+        Irradiance Map Saturation.
+Depth Fade                 -[◄0.0▪▪▪▪▪▪▪▪►]+        GI Application Power that is based on Depth scaling for controlled fade In-N-Out.  Can be set from 0 to 1 and is in the order of Near Depth and Far Depth.
+HDR Extraction Power       -[◄0.0▪▪▪▪▪▪▪▪►]+        Use This to adjust the HDR Power.
 </pre>
 
 ## [Depth Map](https://github.com/BlueSkyDefender/Depth3D/wiki/Shader-DepthMap)
@@ -28,4 +35,9 @@ Subsurface Diffusion Blur  -[◄▪▪0.125▪▪▪▪►]+         Diffusion B
 Depth Map Selection         [DM0 Normal ▼]          This sets zBuffer linearization. [DM0 Normal ▼] [DM1 Reversed ▼]
 Depth Map Adjustment       -[◄▪7.5▪▪▪▪▪▪▪►]+        This allows for you to adjust the zBuffer precision on the fly.
 Depth Map Offset           -[◄▪▪▪▪0.0▪▪▪▪►]+        Depth Map Offset is for non-conforming ZBuffer. Most of the time leave this alone.
+</pre>
+
+## Extra Options
+<pre>
+Smoothing Amount           -[◄▪▪▪▪▪5▪▪▪▪▪►]+        This raises or lowers Samples used for the Final DeNoisers which in turn affects Performance.
 </pre>
