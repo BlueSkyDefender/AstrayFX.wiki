@@ -44,26 +44,24 @@ Smoothing Amount           -[◄▪▪▪▪▪5▪▪▪▪▪►]+        This
 
 ---
 <pre>
-I do hope I made this shader easy as I can to use. It should be a solo file with no external folders or textures. 
-Everything that's is needed for GI alone is in this shader file called RadiantGI.fx
+I do hope I made this shader as easy as I can for you to use. It should be a solo file with no external folders or textures. Everything that is needed for GI alone is in this shader file called RadiantGI.fx. Any Texture and or Header files are optional. But, they do and can enhance RadiantGI if used.
 
-PCGI_One should always be on top of PCGI_Beta at all times.
+PCGI_One should always be on top of PCGI_Two at all times.
 
 PCGI_One is the GI Ray Generator.
                                       You can slide any shader between them ;).
 PCGI_Two is what used to apply GI.
 
 PCGI area is what you used to adjust Rays and how they apply to the screen.
-			  
+SSLT area is used to adjust Subsurface Scattering on Human Bodies in the image.			  
 Image area is what you used to adjust RadiantGI image output.
-
-Image area is what you used to adjust RadiantGI image output.
-
 Depth Map area is what you used to adjust Depth Buffer for this shader
-
 Extra Options is used for debugging the information above.
 
 For more options and information please go inside the shader and read.
 
+For a basic Help Video See this one.
 https://www.youtube.com/watch?v=soXozWWV7e0
+For a more advance one Click Here.
+?????? Here ?????? My buddy my pal my friend is working on it......... 
 </pre>
