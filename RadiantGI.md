@@ -25,7 +25,7 @@ Skin Distance              -[◄▪▪▪▪0.25▪▪▪►]+         Lets you 
 <pre>
 Blend Mode                  [Mix ▼]                 Use this to change the look of GI when applied to the final image. | Mix | Overlay | Softlight | Add |
 Power                      -[◄▪▪▪▪0.5▪▪▪▪►]+        Main overall GI application power control.
-Luma Power                 -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the white Luma strength of the image.
+Luma Power                 -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the white strength in the image.
 Saturation                 -[◄▪▪▪▪1.0▪▪▪▪►]+        Irradiance Map Saturation.
 Depth Fade                 -[◄0.0▪▪▪▪▪▪▪▪►]+        GI Application Power that is based on Depth scaling for controlled fade In-N-Out.  Can be set from 0 to 1 and is in the order of Near Depth and Far Depth.
 HDR Extraction Power       -[◄0.0▪▪▪▪▪▪▪▪►]+        Use This to adjust the HDR Power.
