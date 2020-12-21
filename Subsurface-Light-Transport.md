@@ -1,4 +1,5 @@
 [Look Up Table for RadiantGI SSLT Skin Detection.](https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/IsolateSkintones.png)
+![](https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/IsolateSkintones.png)
 
 ##Subsurface Scattering Extras
 <pre>
