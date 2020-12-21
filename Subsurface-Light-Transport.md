@@ -4,7 +4,9 @@
 ## LUT Install
 <pre>
 Save this texture as IsolateSkintones.png and drop it in the texture folder if you installed RadiantGI with the ReShade Installer.
+
 If you downloaded the shader and just dropped it in with the ReShade.dll then just drop it next to the shader.
+
 If you have your own installation, You need to target ReShade to the correct Texture Folder that you made.
 
 Below are is a new option that opens up in the RadiantGI menu that give you more control over this LUT. Use it to fine tune it.
