@@ -1,1 +1,1 @@
-####Welcome to the AstrayFX wiki!
+Welcome to the AstrayFX wiki!
