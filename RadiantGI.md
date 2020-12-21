@@ -46,7 +46,7 @@ Smoothing Amount           -[◄▪▪▪▪▪5▪▪▪▪▪►]+        This
 <pre>
 I do hope I made this shader as easy as I can for you to use. It should be a solo file with no external folders or textures. Everything that is needed for GI alone is in this shader file called RadiantGI.fx. Any Texture and or Header files are optional. But, they do and can enhance RadiantGI if used.
 
-PCGI_One should always be on top of PCGI_Two at all times.
+PCGI_One should always above of PCGI_Two at all times.
 
 PCGI_One is the GI Ray Generator.
                                       You can slide any shader between them ;).
