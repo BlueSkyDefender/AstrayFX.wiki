@@ -41,3 +41,29 @@ Depth Map Offset           -[◄▪▪▪▪0.0▪▪▪▪►]+        Depth Ma
 Debug View                  [RadiantGI ▼]           View Debug Buffers. [Irradiance Map ▼] [Depth & Normals ▼]
 Smoothing Amount           -[◄▪▪▪▪▪5▪▪▪▪▪►]+        This raises or lowers Samples used for the Final DeNoisers which in turn affects Performance.
 </pre>
+
+---
+<pre>
+I do hope I made this shader easy as I can to use. It should be a solo file with no external folders or textures. 
+Everything that's is needed for GI alone is in this shader file called RadiantGI.fx
+
+PCGI_One should always be on top of PCGI_Beta at all times.
+
+PCGI_One is the GI Ray Generator.
+                                      You can slide any shader between them ;).
+PCGI_Two is what used to apply GI.
+
+PCGI area is what you used to adjust Rays and how they apply to the screen.
+			  
+Image area is what you used to adjust RadiantGI image output.
+
+Image area is what you used to adjust RadiantGI image output.
+
+Depth Map area is what you used to adjust Depth Buffer for this shader
+
+Extra Options is used for debugging the information above.
+
+For more options and information please go inside the shader and read.
+
+https://www.youtube.com/watch?v=soXozWWV7e0
+</pre>
