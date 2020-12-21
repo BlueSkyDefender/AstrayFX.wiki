@@ -39,5 +39,6 @@ Depth Map Offset           -[◄▪▪▪▪0.0▪▪▪▪►]+        Depth Ma
 
 ## Extra Options
 <pre>
+Debug View                  [RadiantGI ▼]           View Debug Buffers. [Irradiance Map ▼] [Depth & Normals ▼]
 Smoothing Amount           -[◄▪▪▪▪▪5▪▪▪▪▪►]+        This raises or lowers Samples used for the Final DeNoisers which in turn affects Performance.
 </pre>
