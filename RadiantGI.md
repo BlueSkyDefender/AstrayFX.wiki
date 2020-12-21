@@ -1,6 +1,27 @@
-## Depth3D Menu
+#### Depth3D Menu
 
-<img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="600" height="1000">
+<img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="600" height="950">
+
+### Depth Map
+
+## Point Cloud Global Illumination
+<pre>
+Samples                    -[◄▪▪▪6▪▪▪▪▪▪▪►]+        GI Sample Quantity is used to increase samples amount as a side effect this reduces noise.
+General Ray Length         -[◄▪▪▪▪75▪▪▪▪▪►]+        General GI Ray Length adjustment is used to increase the Ray Casting Distance.
+Target Lighting            -[◄▪▪▪0.05▪▪▪▪►]+        Lets you Target the brightest part of the image and use that only for GI.
+Near Details               -[◄0.125▪►]+-[◄0.0▪►]+   Lets you adjust detail of objects near the cam and or like weapon hand GI. The 2nd Option is for Weapon Hands in game that fall out of range.
+Trimming                   -[◄▪▪▪0.25▪▪▪▪►]+        Trim GI by limiting how far the GI is able to effect the surrounding objects.
+</pre>
+
+## Subsurface Light Transport
+<pre>
+Subsurface Light Transport -[◄▪▪▪6▪▪▪▪▪▪▪►]+        Enable The Subsurface Light Transport Function to create a Subsurface Scattering effect.
+Upper Scattering           -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the Light Wrap Form Factor to adjust the Subsurface Scattering effect.
+Deep Scattering            -[◄▪▪▪▪0.1▪▪▪▪►]+        Control Thickness Estimation Form Factor to create a Deep Tissue Scattering effect.
+Internal Color & Luma Map  -[◄0.333►]+-[◄0.0▪►]+-[◄0.0▪►]+-[◄0.333►]+ Since I can't tell what the internal color of the Deep Tissue you need to set this your self for RGB. The last one controls the Luma Map that lets bright lights approximate deep tissue color.
+Subsurface Diffusion Blur  -[◄▪▪0.125▪▪▪▪►]+         Diffusion Blur is used too softens the lighting and makes the person a little more realistic by mimicking this effect skin has on light. Simulate light diffusion favor red blurring over other colors.
+
+</pre>
 
 ## [Depth Map](https://github.com/BlueSkyDefender/Depth3D/wiki/Shader-DepthMap)
 <pre>
