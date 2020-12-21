@@ -1,6 +1,6 @@
 ## Depth3D Menu
 
-<img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="562" height="720">
+<img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="600" height="800">
 
 ## [Depth Map](https://github.com/BlueSkyDefender/Depth3D/wiki/Shader-DepthMap)
 <pre>
