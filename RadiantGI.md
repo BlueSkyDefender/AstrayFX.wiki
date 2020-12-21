@@ -1,5 +1,3 @@
-# RadiantGI Menu
-
 <img src="https://github.com/BlueSkyDefender/AstrayFX/blob/master/.github/RadiantGIMenu.png " width="600" height="950">
 
 ## Point Cloud Global Illumination
