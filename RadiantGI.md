@@ -11,7 +11,7 @@ Near Details               -[◄0.125▪►]+-[◄0.0▪►]+   Lets you adjust 
 Trimming                   -[◄▪▪▪0.25▪▪▪▪►]+        Trim GI by limiting how far the GI is able to effect the surrounding objects.
 </pre>
 
-## Subsurface Light Transport
+## [Subsurface Light Transport](https://github.com/BlueSkyDefender/AstrayFX/wiki/Subsurface-Light-Transport)
 <pre>
 Subsurface Light Transport -[◄▪▪▪6▪▪▪▪▪▪▪►]+        Enable The Subsurface Light Transport Function to create a Subsurface Scattering effect.
 Upper Scattering           -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the Light Wrap Form Factor to adjust the Subsurface Scattering effect.
