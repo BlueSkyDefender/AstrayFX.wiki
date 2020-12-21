@@ -27,7 +27,7 @@ Blend Mode                  [Mix ▼]                 Use this to change the loo
 Power                      -[◄▪▪▪▪0.5▪▪▪▪►]+        Main overall GI application power control.
 Luma Power                 -[◄▪▪▪▪0.5▪▪▪▪►]+        Control the white strength in the image.
 Saturation                 -[◄▪▪▪▪1.0▪▪▪▪►]+        Irradiance Map Saturation.
-Depth Fade                 -[◄0.0▪▪▪▪▪▪▪▪►]+        GI Application Power that is based on Depth scaling for controlled fade In-N-Out.  Can be set from 0 to 1 and is in the order of Near Depth and Far Depth.
+Depth Fade                 -[◄0.0▪▪▪▪▪▪▪▪►]+        GI Application Power that is based on Depth scaling for controlled fade In-N-Out.  Can be set from 0 to 1 and is Set to Zero for No Culling.
 HDR Extraction Power       -[◄0.0▪▪▪▪▪▪▪▪►]+        Use This to adjust the HDR Power.
 </pre>
 
