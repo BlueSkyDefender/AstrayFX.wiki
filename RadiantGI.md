@@ -18,6 +18,7 @@ Upper Scattering           -[◄▪▪▪▪0.5▪▪▪▪►]+        Control 
 Deep Scattering            -[◄▪▪▪▪0.1▪▪▪▪►]+        Control Thickness Estimation Form Factor to create a Deep Tissue Scattering effect.
 Internal Color & Luma Map  -[◄0.333►]+-[◄0.0▪►]+-[◄0.0▪►]+-[◄0.333►]+ Since I can't tell what the internal color of the Deep Tissue you need to set this your self for RGB. The last one controls the Luma Map that lets bright lights approximate deep tissue color.
 Subsurface Diffusion Blur  -[◄▪▪0.125▪▪▪▪►]+         Diffusion Blur is used too softens the lighting and makes the person a little more realistic by mimicking this effect skin has on light. Simulate light diffusion favor red blurring over other colors.
+Skin Distance              -[◄▪▪▪▪0.25▪▪▪►]+         Lets you control how far we need to search and seek for human skin.
 </pre>
 
 ## Image
