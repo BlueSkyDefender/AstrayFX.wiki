@@ -17,4 +17,4 @@ You can also make your own LUT to target other things in game. Another idea is M
 Skin Distance & Seeking    -[◄0.25▪►]+-[◄▪0.5▪►]+   Lets you control how far we need to search and seek for human skin.
 </pre>
 
-This Look Up Table for RadiantGI is used for the more advance form of Skin Detection that Prod80 Helped/Made for me. Thank you.
+This Look Up Table for RadiantGI is used for the more advance form of Skin Detection that ![Prod80](https://github.com/prod80/prod80-ReShade-Repository/) Helped/Made for me. Thank you.
