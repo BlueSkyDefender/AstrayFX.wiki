@@ -7,6 +7,8 @@ Save this texture as "IsolateSkintones.png" and drop it in the same folder that 
 
 If you get the error V__TexName You need to also place a copy of "IsolateSkintones.png." In your texture folder as well. Seems like a ReShade Bug.
 
+Oh..... ya Clear the ReShade cache. ReShade effect caching causes this issue. this can be cleared in the setting tab. 
+
 Below are is a new option that opens up in the RadiantGI menu that give you more control over this LUT. Use it to fine tune it.
 
 You can also make your own LUT to target other things in game. Another idea is Maybe retarget the LUT to look only for Green and apply SSLT to leafs/grass.......
